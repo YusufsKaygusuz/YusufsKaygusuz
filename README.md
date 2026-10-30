@@ -26,7 +26,7 @@
 <a href="https://www.yusufskaygusuz.com/yazilar/teknofest-2024/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/recognition-dark.svg" />
-    <img src="assets/recognition-light.svg" width="100%" alt="TEKNOFEST 2024 — 1st in Türkiye · Huawei ICT — 1st in Türkiye · TEKNOFEST 2022 — Top 10" />
+    <img src="assets/recognition-light.svg" width="100%" alt="TEKNOFEST 2024 — 1st in Türkiye · Huawei ICT — 1st in Türkiye · Istanbul Governorship — letter of appreciation" />
   </picture>
 </a>
 
