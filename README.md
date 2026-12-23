@@ -1,12 +1,12 @@
 <a href="https://www.yusufskaygusuz.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-    <img src="assets/header-light.svg" width="100%" alt="Yusuf Sami Kaygusuz — Computer Engineer, CTO at Jet Kampüs" />
+    <img src="assets/header-light.svg" width="100%" alt="Yusuf Sami Kaygusuz — Computer Engineer, CTO in education technology" />
   </picture>
 </a>
 
 <p align="center">
-  CTO at <a href="https://jetkampus.com"><b>Jet Kampüs</b></a> — building secure backends, machine-learning models<br>
+  CTO at a private company in education technology. I build secure backends, machine-learning models<br>
   and the web &amp; mobile apps around them. Previously at <b>Borsa İstanbul</b> and <b>Baykar</b>.
 </p>
 
@@ -38,8 +38,8 @@
 </picture>
 
 <p align="center">
-  <a href="https://jetkampus.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jetkampus-dark.svg" /><img src="assets/card-jetkampus-light.svg" width="49%" alt="Jet Kampüs — coaching and speed-reading platform" /></picture></a>
   <a href="https://www.yusufskaygusuz.com/yazilar/teknofest-2024/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-fraud-dark.svg" /><img src="assets/card-fraud-light.svg" width="49%" alt="Fraud Detection — TEKNOFEST 2024, 1st in Türkiye" /></picture></a>
+  <a href="https://online.ahmetburakyalcin.av.tr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-onlinehukuk-dark.svg" /><img src="assets/card-onlinehukuk-light.svg" width="49%" alt="Online Hukuk — online legal advice by appointment" /></picture></a>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cybershield-dark.svg" /><img src="assets/card-cybershield-light.svg" width="49%" alt="CyberShield — cyber-security training platform" /></picture>
   <a href="https://www.yusufskaygusuz.com/yazilar/yuz-tanima-hasta-yonlendirme/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-faceid-dark.svg" /><img src="assets/card-faceid-light.svg" width="49%" alt="Face-ID Patient Routing — TÜBİTAK 2209-A" /></picture></a>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kaysec-dark.svg" /><img src="assets/card-kaysec-light.svg" width="49%" alt="KaySec — security package for Django" /></picture>
@@ -47,7 +47,7 @@
 </p>
 
 <p align="center">
-  <sub>Also shipped: <a href="https://ahmetburakyalcin.av.tr">Online Hukuk</a> · <a href="https://depporium.com">Depporium</a> · MAFEL Otomasyon &nbsp;|&nbsp; Open source: <a href="https://github.com/YusufsKaygusuz/SincAppMaps">SincAppMaps</a> · <a href="https://github.com/YusufsKaygusuz/SpaceApp">SpaceApp</a> · <a href="https://github.com/YusufsKaygusuz/NLP-Project">NLP-Project</a></sub>
+  <sub>Also shipped: <a href="https://depporium.com">Depporium</a> · MAFEL Otomasyon &nbsp;|&nbsp; Open source: <a href="https://github.com/YusufsKaygusuz/SincAppMaps">SincAppMaps</a> · <a href="https://github.com/YusufsKaygusuz/SpaceApp">SpaceApp</a> · <a href="https://github.com/YusufsKaygusuz/NLP-Project">NLP-Project</a></sub>
 </p>
 
 <br>
